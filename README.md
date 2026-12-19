@@ -19,8 +19,7 @@ Peers, professors, and recruiters or employers.
 - **Cloud & Data:** Firebase, Supabase, Render, Vercel, Netlify
 
 **5. What projects or work will you showcase?**
-- **Gone Phishing** — A phishing analysis tool: check links against known phishing sites or paste an email for an AI safety rating. Built as a team project for the CTP Web Development track. Next.js, TypeScript, PostgreSQL, deployed on Azure.
-- **CUNY Connect** — A CUNY-only student platform with a campus feed, Gemini-powered AI study assistant, and rewards system, built at CTP Hacks 2026.
+- **LaxMovies** — Full-stack React app for browsing 500,000+ movies with Firebase authentication and Firestore-backed favorites. Deployed on Netlify.
 - **FitnessTrainerAI** — A JavaScript chatbot that generates personalized fitness plans using the Gemini AI API.
 - **BlackScholes Dashboard** — An interactive Python/Streamlit dashboard for options pricing using the Black-Scholes model, with real-time Yahoo Finance data, Greeks analysis, and heatmaps.
 
